@@ -2,4 +2,4 @@
 
 | Week | Reports |
 |------|---------|
-| [week-49](week-49/README.md) | 6 |
+| [week-49](week-49/README.md) | 7 |

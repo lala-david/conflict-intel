@@ -10,38 +10,38 @@
 | 2026-12-03 | 796 | 500 | 35 | 1952 | 0 |
 | 2026-12-04 | 789 | 500 | 34 | 1952 | 0 |
 | 2026-12-05 | 791 | 500 | 39 | 1952 | 0 |
-| 2026-12-06 | 791 | 500 | 26 | 1952 | 0 |
-| **합계** | **5460** | **3500** | **213** | **13664** | **0** |
+| 2026-12-06 | 773 | 500 | 33 | 1952 | 0 |
+| **합계** | **5442** | **3500** | **220** | **13664** | **0** |
 
 ## 국가별 활동 순위
 
 | 순위 | 국가 | 이벤트 수 |
 |------|------|-----------|
-| 1 | United States of America | 967 |
-| 2 | Ukraine | 316 |
-| 3 | Israel | 234 |
-| 4 | Russia | 219 |
-| 5 | Australia | 109 |
-| 6 | United Kingdom | 104 |
-| 7 | Pakistan | 81 |
-| 8 | Iran | 76 |
-| 9 | Palestinian Territories | 62 |
-| 10 | Lebanon | 60 |
+| 1 | United States of America | 1127 |
+| 2 | Ukraine | 344 |
+| 3 | Israel | 252 |
+| 4 | Russia | 244 |
+| 5 | Pakistan | 160 |
+| 6 | Australia | 138 |
+| 7 | United Kingdom | 114 |
+| 8 | Iran | 107 |
+| 9 | Palestinian Territories | 73 |
+| 10 | Canada | 69 |
 
 ## 소스별 분포
 
-- expert_rss: 639건
-- gdelt: 2875건
-- google_news: 91건
+- expert_rss: 685건
+- gdelt: 3407건
+- google_news: 104건
 - ofac: 1건
-- telegram: 14건
+- telegram: 16건
 
 ## 카테고리별 분포
 
 | 카테고리 | 이벤트 | 사망자 |
 |----------|--------|--------|
-| unclassified | 3528 | 0 |
-| terrorism | 91 | 2837 |
+| unclassified | 4109 | 0 |
+| terrorism | 103 | 3006 |
 | counterterrorism | 1 | 0 |
 
 ---
