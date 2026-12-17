@@ -4,4 +4,4 @@
 |------|---------|
 | [week-49](week-49/README.md) | 7 |
 | [week-50](week-50/README.md) | 8 |
-| [week-51](week-51/README.md) | 3 |
+| [week-51](week-51/README.md) | 4 |
